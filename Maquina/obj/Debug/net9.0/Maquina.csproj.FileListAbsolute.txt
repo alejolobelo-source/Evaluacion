@@ -1,0 +1,14 @@
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\bin\Debug\net9.0\Maquina.exe
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\bin\Debug\net9.0\Maquina.deps.json
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\bin\Debug\net9.0\Maquina.runtimeconfig.json
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\bin\Debug\net9.0\Maquina.dll
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\bin\Debug\net9.0\Maquina.pdb
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.AssemblyInfoInputs.cache
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.AssemblyInfo.cs
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.csproj.CoreCompileInputs.cache
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.dll
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\refint\Maquina.dll
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.pdb
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\Maquina.genruntimeconfig.cache
+C:\Users\ESTUDIANTES\Documents\Evaluacion\Maquina\obj\Debug\net9.0\ref\Maquina.dll
